@@ -1,62 +1,101 @@
-### 📄 README.md
 
-```md
-# Multi-Threaded Banking System (Java)
+# **MultiThreaded Banking System**
 
-## 📌 Project Overview
-This project is a Java-based Multi-Threaded Banking System that simulates real-world banking operations such as deposits, withdrawals, transfers, and account management. It demonstrates the use of multithreading and synchronization for handling concurrent transactions safely and efficiently.
+A Java-based console application that simulates a banking system with support for multithreading, admin/customer menus, ATM simulation, and basic account operations.
 
-## 🚀 Features
-- User-friendly console-based banking system
-- Multi-threaded transaction handling
-- Thread-safe deposit and withdrawal operations
-- Account creation and management
-- ATM simulation
-- Admin and customer menus
+---
 
-## 🛠️ Technologies Used
-- Java (Core Java, Multithreading)
-- OOP Concepts
-- Synchronization & Thread Safety
+## 🚀 **Features**
 
-## 📂 Project Structure
+### **👤 Customer Features**
+
+* Create new account
+* Check balance
+* Deposit money
+* Withdraw money
+* Transfer money
+* View account details
+
+### **🛠 Admin Features**
+
+* View all accounts
+* Delete account
+* Search accounts
+* Manage customer data
+
+### **🏧 ATM Simulation**
+
+* Concurrent ATM operations
+* Thread-safe database access
+* Demonstrates Java multithreading with synchronization
+
+### **📦 Architecture**
+
+* `MainMenu` – entry point
+* `Database` – in-memory account store
+* `Account` – model class
+* `CustomerMenu`, `AdminMenu` – menu handlers
+* `AtmSimulation` – multithreading demo
+
+---
+
+## 📁 **Project Structure**
+
+```
+src/
+ └── com/
+      └── bankingSystem/
+           ├── MainMenu.java
+           ├── Database.java
+           ├── TestDatabase.java
+           ├── menu/
+           │      ├── AdminMenu.java
+           │      ├── CustomerMenu.java
+           │      └── AtmSimulation.java
+           └── model/
+                  └── Account.java
 ```
 
-MultiThreaded_BankingSystem-master/
-│
-├── src/
-│   └── com/
-│       └── bankingSystem/
-│           ├── menu/
-│           ├── model/
-│           └── *.java
-│
-├── bin/
-└── README.md
+---
 
-````
+## 🧵 **Multithreading Used**
 
-## ▶️ How to Run the Project
+* Multiple ATM threads accessing the same account
+* Synchronization blocks to prevent race conditions
+* Thread-safe read/write operations
 
-### 1. Compile the project:
-```bash
-javac -d bin (Get-ChildItem -Recurse -Filter *.java | ForEach-Object {$_.FullName})
-````
+---
 
-### 2. Run the project:
+## 🛠 **How to Compile**
 
-```bash
+Run inside project directory:
+
+```
+javac -d bin src/com/bankingSystem/*.java src/com/bankingSystem/menu/*.java src/com/bankingSystem/model/*.java
+```
+
+---
+
+## ▶️ **How to Run**
+
+```
 java -cp bin com.bankingSystem.MainMenu
 ```
 
-## 🎯 Learning Outcomes
+---
 
-* Hands-on experience with Java multithreading
-* Understanding of synchronization and race conditions
-* Real-world simulation of concurrent banking operations
+## 📘 **Requirements**
 
-## 👨‍💻 Author
+* Java JDK 8+
+* Any terminal (VS Code, CMD, PowerShell)
 
-**Varshith Sai**
+---
 
-GitHub: [https://github.com/Varshith-2C0](https://github.com/Varshith-2C0)
+## 👨‍💻 **Author**
+
+**Vinay Shankar**
+
+
+
+
+
